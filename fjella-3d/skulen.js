@@ -179,7 +179,7 @@ const O=new OrbitControls(cam,R.domElement);Object.assign(O,{enableDamping:true,
 const start={p:[-12,33,100],t:[28,13,-6]};
 const ST=[
 {n:'Hovudbygget',at:[20,17.5,-6],p:[13.5,6,29],t:[20.5,7.2,-2],b:'skulebygget.webp',a:'Det raude hovudbygget sett frå plenen',x:'Det raude trebygget er hjartet på skulen, midt i Ørsta sentrum.'},
-{n:'Internatet',at:[-8.7,16,-12],p:[13,31,37],t:[-5,5,-9],b:'elevrom.webp',a:'Dobbeltrom med to senger og vindauge',x:'Dei fleste bur på dobbeltrom, gjerne med ein frå ei anna linje.',m:'Plasseringa må stadfestast av skulen.'},
+{n:'Internatet',at:[-8.7,16,-12],p:[13,31,37],t:[-5,5,-9],b:'elevrom.webp',a:'Dobbeltrom med to senger og vindauge',x:'Dei fleste bur på dobbeltrom, gjerne med ein frå ei anna linje.'},
 {n:'Gymsalen',at:[59.5,10.5,4],p:[24,21,33],t:[56,3,-1],b:'volleyball.webp',a:'Elevar spelar volleyball i gymsalen',x:'Skulen har gymsal, klatrevegg og treningssenter.'},
 {n:'Tunet',at:[17,2.5,15],p:[43,7,24],t:[15,4,3],b:'solnedgang-gjeng.webp',a:'Ein stor gjeng elevar samla i solnedgang',x:'Rundt hundre elevar bur og går på skule rundt det same tunet.'}];
 $('ut').onclick=lukk;
